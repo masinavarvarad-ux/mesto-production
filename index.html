@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>Mesto</title>
-    <script type="module" crossorigin src="./assets/index-C9sxeumj.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BEao-Vn5.css">
+    <script type="module" crossorigin src="./assets/index-BQwppS8o.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Xbs-efcf.css">
   </head>
 
   <body class="page">
@@ -21,7 +21,6 @@
       </header>
 
       <main class="content">
-
         <section class="profile page__section">
           <div class="profile__image"></div>
 
@@ -47,7 +46,6 @@
         <section class="places page__section">
           <ul class="places__list"></ul>
         </section>
-
       </main>
 
       <footer class="footer page__section">
@@ -58,10 +56,10 @@
 
       <div class="popup popup_type_edit">
         <div class="popup__content">
-
           <button
             type="button"
             class="popup__close"
+            aria-label="Закрыть окно"
           ></button>
 
           <h3 class="popup__title">
@@ -73,9 +71,7 @@
             name="edit-profile"
             novalidate
           >
-
             <label class="popup__label">
-
               <input
                 type="text"
                 name="user-name"
@@ -93,17 +89,15 @@
                 class="popup__error"
                 id="user-name-error"
               ></span>
-
             </label>
 
             <label class="popup__label">
-
               <input
                 type="text"
                 name="user-description"
                 id="user-description"
                 class="popup__input popup__input_type_description"
-                placeholder="Занятие"
+                placeholder="О себе"
                 required
                 minlength="2"
                 maxlength="200"
@@ -113,7 +107,6 @@
                 class="popup__error"
                 id="user-description-error"
               ></span>
-
             </label>
 
             <button
@@ -123,17 +116,16 @@
             >
               Сохранить
             </button>
-
           </form>
         </div>
       </div>
 
       <div class="popup popup_type_new-card">
         <div class="popup__content">
-
           <button
             type="button"
             class="popup__close"
+            aria-label="Закрыть окно"
           ></button>
 
           <h3 class="popup__title">
@@ -145,9 +137,7 @@
             name="new-place"
             novalidate
           >
-
             <label class="popup__label">
-
               <input
                 type="text"
                 name="place-name"
@@ -157,17 +147,17 @@
                 required
                 minlength="2"
                 maxlength="30"
+                pattern="[A-Za-zА-Яа-яЁё\s-]+"
+                data-error-message="Разрешены только латинские, кириллические буквы, знаки дефиса и пробелы"
               />
 
               <span
                 class="popup__error"
                 id="place-name-error"
               ></span>
-
             </label>
 
             <label class="popup__label">
-
               <input
                 type="url"
                 name="place-link"
@@ -181,7 +171,6 @@
                 class="popup__error"
                 id="place-link-error"
               ></span>
-
             </label>
 
             <button
@@ -191,18 +180,16 @@
             >
               Создать
             </button>
-
           </form>
         </div>
       </div>
 
       <div class="popup popup_type_image">
-
         <div class="popup__content popup__content_content_image">
-
           <button
             type="button"
             class="popup__close"
+            aria-label="Закрыть изображение"
           ></button>
 
           <img
@@ -212,17 +199,15 @@
           />
 
           <p class="popup__caption"></p>
-
         </div>
       </div>
 
       <div class="popup popup_type_edit-avatar">
-
         <div class="popup__content">
-
           <button
             type="button"
             class="popup__close"
+            aria-label="Закрыть окно"
           ></button>
 
           <h3 class="popup__title">
@@ -234,9 +219,7 @@
             name="edit-avatar"
             novalidate
           >
-
             <label class="popup__label">
-
               <input
                 type="url"
                 name="user-avatar"
@@ -250,7 +233,6 @@
                 class="popup__error"
                 id="user-avatar-error"
               ></span>
-
             </label>
 
             <button
@@ -260,18 +242,16 @@
             >
               Сохранить
             </button>
-
           </form>
         </div>
       </div>
 
       <div class="popup popup_type_info">
-
         <div class="popup__content popup__content_content_info">
-
           <button
             type="button"
             class="popup__close"
+            aria-label="Закрыть окно"
           ></button>
 
           <h3 class="popup__title"></h3>
@@ -283,17 +263,13 @@
           </h4>
 
           <ul class="popup__list"></ul>
-
         </div>
       </div>
 
     </div>
 
-
     <template id="card-template">
-
       <li class="places__item card">
-
         <img
           class="card__image"
           src=""
@@ -301,7 +277,6 @@
         />
 
         <div class="card__control">
-
           <button
             type="button"
             class="card__control-button card__control-button_type_info"
@@ -313,15 +288,12 @@
             class="card__control-button card__control-button_type_delete"
             aria-label="Удалить карточку"
           ></button>
-
         </div>
 
         <div class="card__description">
-
           <h2 class="card__title"></h2>
 
           <div class="card__likes">
-
             <button
               type="button"
               class="card__like-button"
@@ -329,32 +301,22 @@
             ></button>
 
             <p class="card__like-count"></p>
-
           </div>
-
         </div>
-
       </li>
-
     </template>
 
     <template id="popup-info-definition-template">
-
       <div class="popup__info-item">
-
         <dt class="popup__info-term"></dt>
-
         <dd class="popup__info-description"></dd>
-
       </div>
-
     </template>
 
     <template id="popup-info-user-preview-template">
-
       <li class="popup__list-item popup__list-item_type_badge"></li>
-
     </template>
+
 
   </body>
 </html>
