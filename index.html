@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>Mesto</title>
-    <script type="module" crossorigin src="./assets/index-BQwppS8o.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Xbs-efcf.css">
+    <script type="module" crossorigin src="./assets/index-pisA-fXS.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-7RP4jN1u.css">
   </head>
 
   <body class="page">
@@ -81,7 +81,7 @@
                 required
                 minlength="2"
                 maxlength="40"
-                pattern="[A-Za-zА-Яа-яЁё\s-]+"
+                pattern="[A-Za-zА-Яа-яЁё \-]+"
                 data-error-message="Разрешены только латинские, кириллические буквы, знаки дефиса и пробелы"
               />
 
@@ -147,7 +147,7 @@
                 required
                 minlength="2"
                 maxlength="30"
-                pattern="[A-Za-zА-Яа-яЁё\s-]+"
+                pattern="[A-Za-zА-Яа-яЁё \-]+"
                 data-error-message="Разрешены только латинские, кириллические буквы, знаки дефиса и пробелы"
               />
 
@@ -193,7 +193,6 @@
           ></button>
 
           <img
-            src=""
             alt=""
             class="popup__image"
           />
@@ -254,12 +253,12 @@
             aria-label="Закрыть окно"
           ></button>
 
-          <h3 class="popup__title"></h3>
+          <h3 class="popup__title">Информация о карточке</h3>
 
           <dl class="popup__info"></dl>
 
           <h4 class="popup__text">
-            Пользователи, поставившие лайк:
+            Лайкнули:
           </h4>
 
           <ul class="popup__list"></ul>
@@ -272,7 +271,6 @@
       <li class="places__item card">
         <img
           class="card__image"
-          src=""
           alt=""
         />
 
